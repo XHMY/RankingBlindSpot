@@ -1,0 +1,12 @@
+# Core dependencies
+numpy
+pandas
+tqdm
+joblib
+
+# Machine Learning and LLM
+openai
+ag2[openai]
+
+# Information Retrieval
+ir-datasets
